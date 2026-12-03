@@ -1,0 +1,19 @@
+#include<iostream>
+using namespace std;
+int main(){
+    int a,b,c;
+    cout<<"Enter 1st side.";
+    cin>>a;
+    cout<<"Enter 2st side.";
+    cin>>b;
+    cout<<"Enter 3st side.";
+    cin>>c;
+    if((a+b>c) && (b+c>a) && (c+a>b)){
+        cout<<a<<","<<b<<","<<c<<" Can be the sides of triangle";
+    }
+    else{
+        cout<<"Invalid Triange";
+    }
+
+
+}
